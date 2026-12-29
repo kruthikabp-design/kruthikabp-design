@@ -25,7 +25,7 @@ Python · Java · AWS · REST APIs · Postman · ServiceNow · Freshservice · G
 **AI Incident Investigator**  
 A Python-based incident investigation tool that analyses system logs, classifies incident severity and integrates Google's Gemini API to generate investigation hypotheses and troubleshooting recommendations.
 
-[View Project](https://github.com/YOUR_USERNAME/ai-incident-investigator)
+[View Project](https://github.com/kruthikabp-design/ai-incident-investigator)
 
 ### My Approach
 
