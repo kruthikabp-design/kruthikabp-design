@@ -1,6 +1,6 @@
 # Hi, I'm Kruthika 👋
 
-###Software Delivery | Technical Implementation | AI & Enterprise Automation
+##Software Delivery | Technical Implementation | AI & Enterprise Automation
 
 I'm an enterprise technology professional with 6 years of experience working at the intersection of engineering, software implementation and customer facing delivery.
 
